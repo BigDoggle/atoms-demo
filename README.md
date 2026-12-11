@@ -37,7 +37,9 @@
 
 <img src="docs/images/mobile-overview.png" width="280" alt="手机工作台显示应用在线、已发布 V2 和已连接的作品域名">
 
-## 技术栈
+## 系统架构与技术栈
+
+![AtomsDemo 系统架构，展示工作台、后端服务、Agent 团队、构建沙箱与数据存储之间的关系](docs/images/system-architecture.png)
 
 | 模块 | 实现 |
 | --- | --- |
